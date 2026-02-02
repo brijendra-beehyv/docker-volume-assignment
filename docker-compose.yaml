@@ -1,0 +1,14 @@
+services:
+  story-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: story-app
+    ports:
+      - 3000:3000
+    volumes:
+      - story-data:/app/data
+
+volumes:
+  story-data:
+    name: story-data
